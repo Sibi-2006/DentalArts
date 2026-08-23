@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://somnathr1332.github.io/DentalArts/sitemap.xml
