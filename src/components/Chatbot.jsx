@@ -39,8 +39,8 @@ export default function Chatbot() {
         </>
       );
     }
-    if (text.includes('doctor') || text.includes('specialist') || text.includes('venkatesh') || text.includes('mds') || text.includes('implantologist')) {
-      return 'Dr. J. Sakthivel (BDS, MDS) is our chief surgeon and implantologist with 25+ years of experience in advanced dental surgery.';
+    if (text.includes('doctor') || text.includes('specialist') || text.includes('sakthivel') || text.includes('bds') || text.includes('ficoi')) {
+      return 'Dr. J. Sakthivel (BDS, FICOI — USA) is our Oral Health Advocate, dedicated to modern, patient-centred dental care at Dental Arts, Tirupur.';
     }
     if (text.includes('mobile') || text.includes('call') || text.includes('phone') || text.includes('number') || text.includes('contact')) {
       return 'You can reach us directly at +91 93602 93815 for appointments and emergency care.';

@@ -97,8 +97,8 @@ export default function Hero() {
                 </svg>
               </div>
               <div className="hfc-text">
-                <strong>25+ Years Experience</strong>
-                <span>Dr. J. Sakthivel — MDS</span>
+                <strong>8+ Years Experience</strong>
+                <span>Dr. J. Sakthivel — BDS, FICOI (USA)</span>
               </div>
             </div>
           </div>

@@ -21,36 +21,36 @@ export default function Doctor() {
           <div className="doctor-image-side">
             <img
               src={doctorImg}
-              alt="Dr. J. Sakthivel MDS (Prostho) Chief Implantologist and Surgeon at Dental Arts"
+              alt="Dr. J. Sakthivel BDS, FICOI (USA) — Oral Health Advocate at Dental Arts"
               loading="lazy"
             />
             <div className="doctor-image-overlay" />
             <div className="doctor-image-badge">
               <div className="dib-name">Dr. J. Sakthivel</div>
-              <div className="dib-role">MDS (Prostho) — Chief Surgeon &amp; Implantologist</div>
+              <div className="dib-role">BDS, FICOI (USA) — Oral Health Advocate</div>
             </div>
           </div>
 
           {/* Info Side */}
           <div className="doctor-info-side">
             <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', marginBottom: '14px' }}>
-              <span className="tag tag-mint">Chief Surgeon</span>
-              <span className="tag tag-blue">MDS (Prostho)</span>
+              <span className="tag tag-mint">Oral Health Advocate</span>
+              <span className="tag tag-blue">BDS, FICOI (USA)</span>
             </div>
 
             <h3 style={{ fontSize: '2.1rem', fontWeight: 900, marginTop: '8px', marginBottom: '12px', lineHeight: 1.15 }}>
-              Dr. J. Sakthivel <span className="text-grad">MDS (Prostho)</span>
+              Dr. J. Sakthivel <span className="text-grad">BDS, FICOI (USA)</span>
             </h3>
 
             {/* Credentials / Certifications List */}
             <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', marginBottom: '24px' }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '10px', fontSize: '0.95rem', fontWeight: 600, color: 'var(--text-body)' }}>
                 <span style={{ color: 'var(--blue)', fontSize: '1.2rem' }}>🎓</span>
-                Master in Implantology (Ny uni, USA)
+                BDS — Bachelor of Dental Surgery
               </div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '10px', fontSize: '0.95rem', fontWeight: 600, color: 'var(--text-body)' }}>
                 <span style={{ color: 'var(--blue)', fontSize: '1.2rem' }}>📜</span>
-                Diplomate (Laser Dentistry)
+                FICOI — Fellow, International Congress of Oral Implantologists (USA)
               </div>
             </div>
 
@@ -59,12 +59,12 @@ export default function Doctor() {
             </blockquote>
 
             <p className="doctor-bio-text" style={{ marginBottom: '32px' }}>
-              Dr. J. Sakthivel is a highly distinguished Prosthodontist and Implantologist with over 25 years of clinical expertise, currently practicing at Dental Arts, Tirupur. Having mastered implantology from New York University (USA) and earned a Diplomate in Laser Dentistry, he specializes in advanced dental implants, full-mouth reconstructions, painless laser surgeries, and complex rehabilitation.
+              Dr. J. Sakthivel is a passionate Oral Health Advocate and skilled dental surgeon currently practicing at Dental Arts, Tirupur. With a BDS degree and the prestigious FICOI fellowship from the International Congress of Oral Implantologists (USA), he is committed to elevating smiles through modern, patient-centred dentistry — from preventive care and cosmetic treatments to advanced implant solutions.
             </p>
 
             <div className="doctor-stats-row" style={{ paddingTop: '24px' }}>
               <div className="ds-item">
-                <div className="ds-num">25+</div>
+                <div className="ds-num">8+</div>
                 <div className="ds-label">Years Exp</div>
               </div>
               <div className="ds-item">
@@ -72,8 +72,8 @@ export default function Doctor() {
                 <div className="ds-label">Happy Smiles</div>
               </div>
               <div className="ds-item">
-                <div className="ds-num">NYU</div>
-                <div className="ds-label">Alumnus</div>
+                <div className="ds-num">FICOI</div>
+                <div className="ds-label">USA</div>
               </div>
             </div>
           </div>
